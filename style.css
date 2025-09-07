@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #8389a1;
+  background-image: url(download.jpg);
+  color: #2f3640;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 400px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #273c75;
+}
+
+.search-box {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #dcdde1;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  background: #273c75;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  transition: background 0.3s;
+}
+
+.search-box button:hover {
+  background: #40739e;
+}
+
+#result {
+  text-align: left;
+}
+
+
+.word {
+  font-size: 20px;
+  font-weight: bold;
+  color: #192a56;
+}
+
+.phonetic {
+  font-style: italic;
+  color: #718093;
+  margin-bottom: 10px;
+}
+
+.definition {
+  margin: 10px 0;
+}
+
+.example {
+  color: #e84118;
+  font-style: italic;
+}
